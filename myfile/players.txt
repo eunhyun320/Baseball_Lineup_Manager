@@ -1,0 +1,3 @@
+김지찬|58|2001년 3월 8일|centerfield|jichan.jpg|1|우투좌타|빠른발,도루|
+이호성|1|2004년 8월 14일|last_pitcher|hosung.jpg|N|우투우타|정확성,강한어깨|
+원태인|18|2000년 5월 5일|pitcher|taein.jpg|P|우투우타|정확성,강한어깨|

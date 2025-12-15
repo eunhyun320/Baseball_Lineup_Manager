@@ -1,0 +1,309 @@
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+/* .playerform {
+    width: 700px;
+    
+    background-color: #f0f8ff;
+    border: 2px solid #0056b3;
+    padding: 20px;
+    height: 1000px;
+    
+} */
+.playerform {
+    width: 750px;
+    padding: 20px;
+    height: 1000px;
+    border: 2px solid #0056b3;
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    
+    background-color: rgba(240, 248, 255, 0.3); /* 반투명 흰색 레이어 */
+}
+
+/* 배경 이미지용 */
+.playerform::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background-image: url('./images/SL_logo.png');
+    background-repeat: no-repeat;
+    background-position: center 280px;   /* 사진 위치 조절*/
+    background-size: 400px 400px; /* 가로 200px, 세로는 비율 유지 */
+    filter: blur(1px);
+    opacity: 0.2;
+    z-index: 0;
+}
+
+/* 폼 내용 위로 올리기 */
+.playerform form {
+    position: relative;
+    z-index: 1;
+}
+
+table {
+    width: 100%;
+    height: 800px;
+    margin-top: 50px;
+    
+}
+
+td {
+    vertical-align: top;
+}
+td label {
+    display: inline-block;
+    margin-bottom: 6px;  /* 아래 간격 */
+}
+input[type="text"],input[type="number"],
+select,
+textarea {
+    width: 95px;
+    vertical-align: middle; 
+    padding-left: 5px;
+}
+input[type="text"], input[type="number"]{
+    background: none;
+    
+}
+
+textarea {
+    width: 95%;
+    height: 150px;
+    margin-bottom: 15px;
+    border: 1px solid #000;
+    border-radius: 2px;
+    padding-top: 7px;
+}
+textarea:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+.center {
+    text-align: center;
+}
+h1{
+    text-align: center;
+}
+td{
+    font-size: 18px;
+    
+}
+input, select, textarea, label {
+    font-size: 18px;
+}
+.playerchart td:nth-child(1){
+    text-align: center;
+}
+.playerchart td:nth-child(3){
+    width: 120px;
+    text-align: center;
+}
+
+tr:nth-child(1), tr:nth-child(2), tr:nth-child(3), tr:nth-child(6), tr:nth-child(7){
+    height: 50px;
+}
+tr:nth-child(4){
+    height: 140px;
+}
+
+tr:nth-child(5){
+    height: 200px;
+}
+.submit-btn {
+    font-size: 20px;
+    padding: 15px 80px;  
+    
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: background-color 0.3s ease; 
+}
+.submit-btn:hover {
+    background-color:#013975;
+}
+td .text_name {
+    width: 150px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 2px;
+    font-size: 16px;
+    background-color: white; 
+    transition: 0.3s;
+}
+td .text_num, td .text_year, td .text_date{
+    width: 100px;
+    height: 25px;
+    border: 1px solid black;
+    border-radius: 2px;
+    font-size: 16px;
+    background-color: white; 
+    transition: 0.3s;
+}
+
+
+.text_name:focus, .text_num:focus , td .text_year:focus, td .text_date:focus{  
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    
+}
+
+td .select_month, .position, .select_number{
+    height: 30px;
+    font-size: 16px;
+    
+}
+
+td:nth-child(1), td:nth-child(3){
+    
+    padding-top: 3px;
+}
+.select_month {
+    width: 100px;
+    height: 30px;
+    font-size: 16px;
+    padding: 5px;
+    border: 1px solid #000;
+    border-radius: 2px;
+    background-color: white;
+    color: #333;
+    transition: 0.3s;
+    appearance: none;        
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23333" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 1px center;
+    background-size: 25px 50px;
+}
+.select_month:focus {
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+.position{
+    width: 170px;
+    border: 1px solid #000;
+    border-radius: 2px;
+    background-color: white;
+    color: #333;
+    transition: 0.3s;
+    appearance: none;         
+    
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23333" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 1px center;
+    background-size: 25px 50px;
+}
+.position:focus{
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+.select_number{
+    width: 110px;
+    border: 1px solid #000;
+    border-radius: 2px;
+    background-color: white;
+    color: #333;
+    transition: 0.3s;
+    appearance: none;         
+    
+    background-image: url('data:image/svg+xml;utf8,<svg fill="%23333" height="20" viewBox="0 0 24 24" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: right 1px center;
+    background-size: 25px 50px;
+}
+
+.select_number:focus{
+    border-color: #0056b3;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+.file-input-wrapper {
+    display: flex;
+    align-items: center; 
+    gap: 10px;
+}
+
+.file-label {
+    background-color: #ffffff;
+    color: black;
+    border: 2px solid #0056b3;
+    padding: 8px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.file-label:hover {
+    background-color: #0056b3; 
+    color: #ffffff;
+    transition: background-color 0.3s ease;
+}
+
+
+.file-input-wrapper input[type="file"] {
+    position: absolute;
+    left: -9999px; /* 화면 밖으로 숨김 */
+}
+
+.file-name {
+    font-size: 16px; 
+}
+
+.fieldbtn {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.go-field-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: black;
+    border: 2px solid #0056b3;
+    width: 185px;
+    height: 33px;
+    padding-top: 7px;
+    text-align: center;
+    /*padding: 6px 38px;*/
+    font-size: 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+    margin-top: 10px;
+}
+
+.go-field-btn:hover {
+    background-color: #dedfe1;
+    color: black;
+    
+}
+
+/* ------------------------- 건들 ㄴㄴ --------------------*/
+input.text_name:-webkit-autofill {
+    box-shadow: 0 0 0px 1000px white inset !important;
+    -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+    background-color: white !important;
+    transition: background-color 5000s ease-in-out 0s !important;
+    -webkit-text-fill-color: black !important;
+    caret-color: black !important;
+}
+input.text_name:focus:-webkit-autofill {
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5) !important;
+    border-color: #0056b3 !important;
+}
+
+
+
+
+/* ---------------------------------------------------- */
